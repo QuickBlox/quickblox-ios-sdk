@@ -37,6 +37,8 @@
 "screen.title.createDialog" = "Crear canal";
 "screen.title.addMembers" = "Agregar miembros";
 "screen.title.dialogInformation" = "Información de canal";
+"screen.title.emojis" = "Emojis";
+"screen.title.reactions" = "Reacciones";
 
 "alert.actions.add" = "Agregar";
 "alert.actions.dialogName" = "Nombre del canal";
@@ -71,6 +73,7 @@
 "attachment.maxSize.title" = "El archivo cargado supera el tamaño máximo de archivo (10 MB)";
 "attachment.maxSize.hint" = "Seleccione un archivo adjunto más pequeño.";
 "attachment.maxSize.compressibleHint" = "Seleccione un archivo adjunto más pequeño. O haga clic en Usar para comprimir el archivo adjunto y utilizarlo.";
+"attachment.maxSize.compress" = "Comprimir";
 "attachment.title.file" = "archivo";
 "attachment.title.gif" = "GIF";
 
@@ -78,6 +81,8 @@
 "ai.translate.showTranslation" = "Mostrar traducción";
 "ai.answerAssist.title" = "Asistente de respuesta AI";
 "ai.transcribe.title" = "Transcripción AI";
+"ai.assist.title" = "Asistente AI";
+"ai.translate.title" = "Traducción AI";
 
 "permission.camera.title" = "Error de cámara";
 "permission.camera.message" = "La aplicación no tiene acceso a la cámara, vaya a configuración y habilítela.";
@@ -110,3 +115,9 @@
 "features.action.repliedTo" = "Respondido a";
 "features.action.forwardSuccess" = "Mensaje reenviado desde";
 "features.action.forwardFailure" = "Error del mensaje reenviado";
+"screen.reactions.all" = "Todos";
+"screen.reactions.clickToRemove" = "clic para eliminar";
+"screen.reactions.reactionsLimitReached" = "Límite de reacciones alcanzado —\naún puedes usar los emojis que ya están en este mensaje.";
+"screen.reactions.reactionUsersLimitReached" = "Esta reacción está llena —\nelige otro emoji.";
+"screen.reactions.failedToAddReaction" = "No se pudo agregar la reacción";
+"screen.reactions.failedToRemoveReaction" = "No se pudo eliminar la reacción";

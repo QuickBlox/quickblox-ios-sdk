@@ -127,6 +127,7 @@ public class CustomImageTheme: ThemeImageProtocol {
 }
 
 public class CustomThemeString: ThemeStringProtocol {
+    public var compress: String = String(localized: "attachment.maxSize.compress")
     
     public var removeItem: String = String(localized: "alert.message.removeItem")
     public var settings: String = String(localized: "permission.actions.settings")

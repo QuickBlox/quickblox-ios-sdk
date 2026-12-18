@@ -12,21 +12,35 @@
 		2C05E0C72A77D8A6008AE78B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2C05E0C42A77D8A6008AE78B /* Assets.xcassets */; };
 		2C5E9C3929E7490400CDA1FC /* ThemeSelectBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C5E9C3829E7490400CDA1FC /* ThemeSelectBar.swift */; };
 		2C9E0AC829EB3675004B3CF0 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9E0AC729EB3675004B3CF0 /* AppTheme.swift */; };
-		2CA237CB29DC073C004FFA21 /* LoginViewModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA237CA29DC073C004FFA21 /* LoginViewModal.swift */; };
+		2CA237CB29DC073C004FFA21 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA237CA29DC073C004FFA21 /* LoginViewModel.swift */; };
 		2CA237CD29DC116B004FFA21 /* DisplayNameTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA237CC29DC116B004FFA21 /* DisplayNameTextField.swift */; };
 		2CA237CF29DC3077004FFA21 /* BaseTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA237CE29DC3077004FFA21 /* BaseTextField.swift */; };
-		2CA88D872AD7118700BFEAD5 /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 2CA88D862AD7118700BFEAD5 /* QuickBloxUIKit */; };
 		2CBF893229DB3AF10016CF99 /* LoginScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBF892A29DB3AF10016CF99 /* LoginScreen.swift */; };
 		2CBF893329DB3AF10016CF99 /* LoginButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBF892D29DB3AF10016CF99 /* LoginButton.swift */; };
 		2CBF893629DB3AF10016CF99 /* LoginTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBF893129DB3AF10016CF99 /* LoginTextField.swift */; };
 		2CBF893B29DB43E30016CF99 /* TextFieldHint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBF893829DB43E30016CF99 /* TextFieldHint.swift */; };
 		2CBF893C29DB43E30016CF99 /* TextFieldName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBF893929DB43E30016CF99 /* TextFieldName.swift */; };
+		3A32A5C02D774BF40064428E /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3A32A5BF2D774BF40064428E /* QuickBloxUIKit */; };
+		3A5B5A322D49AFDD005DF883 /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3A5B5A312D49AFDD005DF883 /* QuickBloxUIKit */; };
+		3A86F6EF2D37181200D6DCCF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3A86F6EE2D37181200D6DCCF /* LaunchScreen.storyboard */; };
+		3A9E866B2D49488000B4CAD9 /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3A9E866A2D49488000B4CAD9 /* QuickBloxUIKit */; };
+		3A9E866E2D49534300B4CAD9 /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3A9E866D2D49534300B4CAD9 /* QuickBloxUIKit */; };
+		3AABC48130AD87EC00890E6C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AABC48230AD87EC00890E6C /* SettingsView.swift */; };
+		3AB5E2AD2D48F7BD003204BB /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3AB5E2AC2D48F7BD003204BB /* QuickBloxUIKit */; };
+		3AB5E2B02D490A25003204BB /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3AB5E2AF2D490A25003204BB /* QuickBloxUIKit */; };
+		3AB886172D5BCDD50073E9C1 /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3AB886162D5BCDD50073E9C1 /* QuickBloxUIKit */; };
 		3AE104C029BF3B6F009B2B80 /* Connect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE104BF29BF3B6F009B2B80 /* Connect.swift */; };
+		3AE444992D3E70DF002AA373 /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3AE444982D3E70DF002AA373 /* QuickBloxUIKit */; };
+		3AEEFBEA30D4BAB5009B6E8A /* QuickBloxUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3AEEFBE930D4BAB5009B6E8A /* QuickBloxUIKit */; };
 		3AF0154529B092B60021EE49 /* UIKitSampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AF0154429B092B60021EE49 /* UIKitSampleApp.swift */; };
 		3AF0154C29B092B70021EE49 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AF0154B29B092B70021EE49 /* Preview Assets.xcassets */; };
 		3AF0155629B092B70021EE49 /* UIKitSampleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AF0155529B092B70021EE49 /* UIKitSampleTests.swift */; };
 		3AF0156029B092B70021EE49 /* UIKitSampleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AF0155F29B092B70021EE49 /* UIKitSampleUITests.swift */; };
 		3AF0156229B092B70021EE49 /* UIKitSampleUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AF0156129B092B70021EE49 /* UIKitSampleUITestsLaunchTests.swift */; };
+		E7C41A082F0B4C110016CF08 /* QuickBloxUIKitStart.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C41A072F0B4C110016CF07 /* QuickBloxUIKitStart.swift */; };
+		E7C41A0A2F0B4C110016CF0A /* CoordinatorRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C41A092F0B4C110016CF09 /* CoordinatorRootView.swift */; };
+		E7C41A0C2F0B4C110016CF0C /* CoordinatorRootViewPhoneTabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C41A0B2F0B4C110016CF0B /* CoordinatorRootViewPhoneTabs.swift */; };
+		E7C41A0E2F0B4C110016CF0E /* CoordinatorRouterPadSplit.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C41A0D2F0B4C110016CF0D /* CoordinatorRouterPadSplit.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -54,7 +68,7 @@
 		2C5E9C3829E7490400CDA1FC /* ThemeSelectBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeSelectBar.swift; sourceTree = "<group>"; };
 		2C9E0AC729EB3675004B3CF0 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
 		2C9E2FE32A87654F0079E7DA /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
-		2CA237CA29DC073C004FFA21 /* LoginViewModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModal.swift; sourceTree = "<group>"; };
+		2CA237CA29DC073C004FFA21 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
 		2CA237CC29DC116B004FFA21 /* DisplayNameTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayNameTextField.swift; sourceTree = "<group>"; };
 		2CA237CE29DC3077004FFA21 /* BaseTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseTextField.swift; sourceTree = "<group>"; };
 		2CBF892A29DB3AF10016CF99 /* LoginScreen.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginScreen.swift; sourceTree = "<group>"; };
@@ -63,6 +77,8 @@
 		2CBF893829DB43E30016CF99 /* TextFieldHint.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TextFieldHint.swift; sourceTree = "<group>"; };
 		2CBF893929DB43E30016CF99 /* TextFieldName.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TextFieldName.swift; sourceTree = "<group>"; };
 		3A5B8E2F2A0EA1DE00058344 /* UIKitSample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = UIKitSample.entitlements; sourceTree = "<group>"; };
+		3A86F6EE2D37181200D6DCCF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3AABC48230AD87EC00890E6C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		3AE104BF29BF3B6F009B2B80 /* Connect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Connect.swift; sourceTree = "<group>"; };
 		3AF0154129B092B60021EE49 /* UIKitSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UIKitSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3AF0154429B092B60021EE49 /* UIKitSampleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitSampleApp.swift; sourceTree = "<group>"; };
@@ -72,6 +88,10 @@
 		3AF0155B29B092B70021EE49 /* UIKitSampleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UIKitSampleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3AF0155F29B092B70021EE49 /* UIKitSampleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitSampleUITests.swift; sourceTree = "<group>"; };
 		3AF0156129B092B70021EE49 /* UIKitSampleUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitSampleUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		E7C41A072F0B4C110016CF07 /* QuickBloxUIKitStart.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuickBloxUIKitStart.swift; sourceTree = "<group>"; };
+		E7C41A092F0B4C110016CF09 /* CoordinatorRootView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoordinatorRootView.swift; sourceTree = "<group>"; };
+		E7C41A0B2F0B4C110016CF0B /* CoordinatorRootViewPhoneTabs.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoordinatorRootViewPhoneTabs.swift; sourceTree = "<group>"; };
+		E7C41A0D2F0B4C110016CF0D /* CoordinatorRouterPadSplit.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoordinatorRouterPadSplit.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -79,7 +99,15 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2CA88D872AD7118700BFEAD5 /* QuickBloxUIKit in Frameworks */,
+				3AB5E2AD2D48F7BD003204BB /* QuickBloxUIKit in Frameworks */,
+				3A9E866E2D49534300B4CAD9 /* QuickBloxUIKit in Frameworks */,
+				3AEEFBEA30D4BAB5009B6E8A /* QuickBloxUIKit in Frameworks */,
+				3AB886172D5BCDD50073E9C1 /* QuickBloxUIKit in Frameworks */,
+				3A5B5A322D49AFDD005DF883 /* QuickBloxUIKit in Frameworks */,
+				3AE444992D3E70DF002AA373 /* QuickBloxUIKit in Frameworks */,
+				3A9E866B2D49488000B4CAD9 /* QuickBloxUIKit in Frameworks */,
+				3A32A5C02D774BF40064428E /* QuickBloxUIKit in Frameworks */,
+				3AB5E2B02D490A25003204BB /* QuickBloxUIKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -103,6 +131,7 @@
 		2C05E0BF2A77D8A6008AE78B /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				3A86F6EE2D37181200D6DCCF /* LaunchScreen.storyboard */,
 				2C05E0C02A77D8A6008AE78B /* Media.xcassets */,
 				2C05E0C12A77D8A6008AE78B /* Localizable.strings */,
 				2C05E0C42A77D8A6008AE78B /* Assets.xcassets */,
@@ -130,8 +159,12 @@
 			isa = PBXGroup;
 			children = (
 				2CBF892A29DB3AF10016CF99 /* LoginScreen.swift */,
+				E7C41A072F0B4C110016CF07 /* QuickBloxUIKitStart.swift */,
+				E7C41A092F0B4C110016CF09 /* CoordinatorRootView.swift */,
+				E7C41A0B2F0B4C110016CF0B /* CoordinatorRootViewPhoneTabs.swift */,
+				E7C41A0D2F0B4C110016CF0D /* CoordinatorRouterPadSplit.swift */,
 				2CBF892B29DB3AF10016CF99 /* Views */,
-				2CA237CA29DC073C004FFA21 /* LoginViewModal.swift */,
+				2CA237CA29DC073C004FFA21 /* LoginViewModel.swift */,
 			);
 			path = LoginScreen;
 			sourceTree = "<group>";
@@ -139,6 +172,7 @@
 		2CBF892B29DB3AF10016CF99 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				3AABC47C30AD87EC00890E6C /* Settings */,
 				2C5E9C3729E748D600CDA1FC /* ThemeSelectBar */,
 				2CBF892C29DB3AF10016CF99 /* Buttons */,
 				2CBF892E29DB3AF10016CF99 /* TextFields */,
@@ -164,6 +198,14 @@
 				2CA237CC29DC116B004FFA21 /* DisplayNameTextField.swift */,
 			);
 			path = TextFields;
+			sourceTree = "<group>";
+		};
+		3AABC47C30AD87EC00890E6C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3AABC48230AD87EC00890E6C /* SettingsView.swift */,
+			);
+			path = Settings;
 			sourceTree = "<group>";
 		};
 		3AF0153829B092B60021EE49 = {
@@ -243,7 +285,15 @@
 			);
 			name = UIKitSample;
 			packageProductDependencies = (
-				2CA88D862AD7118700BFEAD5 /* QuickBloxUIKit */,
+				3AE444982D3E70DF002AA373 /* QuickBloxUIKit */,
+				3AB5E2AC2D48F7BD003204BB /* QuickBloxUIKit */,
+				3AB5E2AF2D490A25003204BB /* QuickBloxUIKit */,
+				3A9E866A2D49488000B4CAD9 /* QuickBloxUIKit */,
+				3A9E866D2D49534300B4CAD9 /* QuickBloxUIKit */,
+				3A5B5A312D49AFDD005DF883 /* QuickBloxUIKit */,
+				3AB886162D5BCDD50073E9C1 /* QuickBloxUIKit */,
+				3A32A5BF2D774BF40064428E /* QuickBloxUIKit */,
+				3AEEFBE930D4BAB5009B6E8A /* QuickBloxUIKit */,
 			);
 			productName = UIKitSample;
 			productReference = 3AF0154129B092B60021EE49 /* UIKitSample.app */;
@@ -293,7 +343,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1420;
-				LastUpgradeCheck = 1420;
+				LastUpgradeCheck = 1620;
 				TargetAttributes = {
 					3AF0154029B092B60021EE49 = {
 						CreatedOnToolsVersion = 14.2;
@@ -319,7 +369,7 @@
 			);
 			mainGroup = 3AF0153829B092B60021EE49;
 			packageReferences = (
-				2CA88D852AD7118700BFEAD5 /* XCRemoteSwiftPackageReference "ios-ui-kit" */,
+				3AEEFBE830D4BAB5009B6E8A /* XCRemoteSwiftPackageReference "ios-ui-kit" */,
 			);
 			productRefGroup = 3AF0154229B092B60021EE49 /* Products */;
 			projectDirPath = "";
@@ -340,6 +390,7 @@
 				2C05E0C62A77D8A6008AE78B /* Localizable.strings in Resources */,
 				2C05E0C52A77D8A6008AE78B /* Media.xcassets in Resources */,
 				2C05E0C72A77D8A6008AE78B /* Assets.xcassets in Resources */,
+				3A86F6EF2D37181200D6DCCF /* LaunchScreen.storyboard in Resources */,
 				3AF0154C29B092B70021EE49 /* Preview Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -366,7 +417,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				2CBF893629DB3AF10016CF99 /* LoginTextField.swift in Sources */,
-				2CA237CB29DC073C004FFA21 /* LoginViewModal.swift in Sources */,
+				2CA237CB29DC073C004FFA21 /* LoginViewModel.swift in Sources */,
 				2CA237CF29DC3077004FFA21 /* BaseTextField.swift in Sources */,
 				2C9E0AC829EB3675004B3CF0 /* AppTheme.swift in Sources */,
 				2CBF893B29DB43E30016CF99 /* TextFieldHint.swift in Sources */,
@@ -375,7 +426,12 @@
 				2CBF893C29DB43E30016CF99 /* TextFieldName.swift in Sources */,
 				3AE104C029BF3B6F009B2B80 /* Connect.swift in Sources */,
 				2CBF893229DB3AF10016CF99 /* LoginScreen.swift in Sources */,
+				E7C41A082F0B4C110016CF08 /* QuickBloxUIKitStart.swift in Sources */,
+				E7C41A0A2F0B4C110016CF0A /* CoordinatorRootView.swift in Sources */,
+				E7C41A0C2F0B4C110016CF0C /* CoordinatorRootViewPhoneTabs.swift in Sources */,
+				E7C41A0E2F0B4C110016CF0E /* CoordinatorRouterPadSplit.swift in Sources */,
 				2C5E9C3929E7490400CDA1FC /* ThemeSelectBar.swift in Sources */,
+				3AABC48130AD87EC00890E6C /* SettingsView.swift in Sources */,
 				2CA237CD29DC116B004FFA21 /* DisplayNameTextField.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -462,6 +518,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/../ios-ui-kit-private/Sources/QuickBloxUIKit/**",
@@ -535,6 +592,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/../ios-ui-kit-private/Sources/QuickBloxUIKit/**",
@@ -573,7 +631,7 @@
 				CODE_SIGN_ENTITLEMENTS = UIKitSample/UIKitSample.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 0;
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"UIKitSample/Preview Content\"";
 				DEVELOPMENT_TEAM = 8885H5G2YX;
 				ENABLE_PREVIEWS = YES;
@@ -600,7 +658,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.2;
+				MARKETING_VERSION = 1.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.quickblox.UIKitSample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -609,7 +667,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -621,7 +679,7 @@
 				CODE_SIGN_ENTITLEMENTS = UIKitSample/UIKitSample.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 0;
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"UIKitSample/Preview Content\"";
 				DEVELOPMENT_TEAM = 8885H5G2YX;
 				ENABLE_PREVIEWS = YES;
@@ -648,7 +706,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.2;
+				MARKETING_VERSION = 1.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.quickblox.UIKitSample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -657,14 +715,13 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 		3AF0156929B092B70021EE49 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -684,7 +741,6 @@
 		3AF0156A29B092B70021EE49 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -704,7 +760,6 @@
 		3AF0156C29B092B70021EE49 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8885H5G2YX;
@@ -722,7 +777,6 @@
 		3AF0156D29B092B70021EE49 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8885H5G2YX;
@@ -779,20 +833,52 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		2CA88D852AD7118700BFEAD5 /* XCRemoteSwiftPackageReference "ios-ui-kit" */ = {
+		3AEEFBE830D4BAB5009B6E8A /* XCRemoteSwiftPackageReference "ios-ui-kit" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/QuickBlox/ios-ui-kit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.3.0;
+				minimumVersion = 0.8.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		2CA88D862AD7118700BFEAD5 /* QuickBloxUIKit */ = {
+		3A32A5BF2D774BF40064428E /* QuickBloxUIKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 2CA88D852AD7118700BFEAD5 /* XCRemoteSwiftPackageReference "ios-ui-kit" */;
+			productName = QuickBloxUIKit;
+		};
+		3A5B5A312D49AFDD005DF883 /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3A9E866A2D49488000B4CAD9 /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3A9E866D2D49534300B4CAD9 /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3AB5E2AC2D48F7BD003204BB /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3AB5E2AF2D490A25003204BB /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3AB886162D5BCDD50073E9C1 /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3AE444982D3E70DF002AA373 /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuickBloxUIKit;
+		};
+		3AEEFBE930D4BAB5009B6E8A /* QuickBloxUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3AEEFBE830D4BAB5009B6E8A /* XCRemoteSwiftPackageReference "ios-ui-kit" */;
 			productName = QuickBloxUIKit;
 		};
 /* End XCSwiftPackageProductDependency section */

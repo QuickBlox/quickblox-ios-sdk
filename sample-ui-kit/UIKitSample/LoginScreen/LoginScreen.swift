@@ -9,6 +9,7 @@
 import SwiftUI
 import Quickblox
 import QuickBloxUIKit
+import QuickBloxLog
 
 struct LoginConstant {
     static let enterToChat = "Login to Chat"
@@ -26,52 +27,55 @@ enum Hint: String {
     case password = "Use alphanumeric characters in a range from 8 to 12. First character must be a letter."
 }
 
+public struct TabIndex: Hashable {
+    public var title: String
+    public var systemIcon: String
+    
+    public init(title: String, systemIcon: String) {
+        self.title = title
+        self.systemIcon = systemIcon
+    }
+}
+
+public extension TabIndex {
+    static let dialogs = TabIndex(title: "Dialogs",
+                                  systemIcon: "message.fill")
+    static let settings = TabIndex(title: "Settings",
+                                   systemIcon: "gearshape.fill")
+    static let exit = TabIndex(title: "Exit",
+                               systemIcon: "figure.walk.departure")
+    static let enter = TabIndex(title: "Enter",
+                                systemIcon: "figure.walk.arrival")
+}
+
 struct LoginScreen: View {
+    
     @Environment(\.dismiss) var dismiss
     
-    @StateObject private var viewModel: LoginViewModal
+    @StateObject private var viewModel: LoginViewModel
     @State public var theme: AppTheme = appThemes[UserDefaults.standard.integer(forKey: "Theme")]
     @State private var loginInfo = LoginConstant.login
-    @State private var selectedTabIndex: QuickBloxUIKit.TabIndex = .dialogs
+    @State private var selectedTabIndex: TabIndex = .dialogs
     
     @State private var tabBarVisibility: Visibility = .visible
     @State private var dialogsPresented: Bool = false
     
-    @State var selectedSegment: ThemeType?
+    /// How to start QuickBloxUIKit after login. See `QuickBloxUIKitStart`.
+    private let start: QuickBloxUIKitStart = .tabs
     
-    private let openWithTabBar: Bool = true //Setting this variable to true will show an example of choosing a color theme of the user's choice and with TabBar
-    
-    init(viewModel: LoginViewModal = LoginViewModal()) {
+    init(viewModel: LoginViewModel = LoginViewModel()) {
         _viewModel = StateObject(wrappedValue: viewModel)
         viewModel.authState = QBSession.current.currentUser != nil
         ? AuthState.authorized : AuthState.unAuthorized
-        if openWithTabBar == false {
+        if start == .rootView {
             tabBarVisibility = .hidden
         }
         setupFeatures()
     }
     
     var body: some View {
-        
         container()
             .environmentObject(viewModel)
-        
-        //Option to open UIKit directly after user authorization in the QuickBlox system.
-        // Upon successful authorization, when viewModel.authState == .authorized the UIKit’s Dialogues screen will automatically open.
-            .if(openWithTabBar == false && viewModel.authState == .authorized, transform: { view in
-                // The entry point to the QuickBlox iOS UI Kit.
-                QuickBloxUIKit.dialogsView(onExit: {
-                    // Handling an event when exiting the QuickBloxUIKit e.g. disconnect and logout
-                    viewModel.disconnect()
-                }, onSelect: { tabIndex in
-                    selectedTabIndex = tabIndex
-                })
-                .onAppear {
-                    tabBarVisibility = .hidden
-                    theme = appThemes[UserDefaults.standard.integer(forKey: "Theme")]
-                    setupSettings()
-                }
-            })
     }
     
     @ViewBuilder
@@ -80,58 +84,53 @@ struct LoginScreen: View {
         case .unAuthorized, .authorization:
             authView()
         case .authorized:
-            if openWithTabBar == true {
-                TabView(selection: $selectedTabIndex) {
-                    QuickBloxUIKit.dialogsView(onSelect: { tabIndex in
-                        if tabIndex != .dialogs {
-                            selectedTabIndex = tabIndex
-                        }
-                    })
-                    .toolbar(tabBarVisibility, for: .tabBar)
-                    .toolbarBackground(theme.color.mainBackground, for: .tabBar)
-                    .toolbarBackground(tabBarVisibility, for: .tabBar)
-                    .tag(TabIndex.dialogs)
-                    .tabItem {
-                        Label(TabIndex.dialogs.title, systemImage: TabIndex.dialogs.systemIcon)
-                    }
-                    .onAppear {
-                        theme = appThemes[UserDefaults.standard.integer(forKey: "Theme")]
-                        setupSettings()
-                        tabBarVisibility = selectedTabIndex != .dialogs ? .visible : .hidden
-                    }
+            switch start.screen(isPhone: QuickBloxUIKit.Navigation.Device.isPhone) {
+            case .rootView:
+                CoordinatorRootView(
+                    theme: $theme,
+                    tabBarVisibility: $tabBarVisibility,
+                    onLogout: { viewModel.disconnect() },
+                    setupSettings: setupSettings
+                )
+            case .phoneTabs:
+                CoordinatorRootViewPhoneTabs(
+                    theme: $theme,
+                    tabBarVisibility: $tabBarVisibility,
+                    selection: $selectedTabIndex,
+                    authState: $viewModel.authState,
+                    setupSettings: setupSettings,
+                    settings: { settingsView() },
+                    exit: { disconnectView() }
+                )
+            case .padSplit:
+                CoordinatorRouterPadSplit(
+                    theme: $theme,
+                    tabBarVisibility: $tabBarVisibility,
+                    selection: $selectedTabIndex,
+                    authState: $viewModel.authState,
+                    setupSettings: setupSettings,
+                    settings: { settingsView() },
+                    exit: { disconnectView() }
+                )
+            }
+        }
+    }
+    
+    @ViewBuilder
+    private func launchView() -> some View {
+        ZStack {
+            Color("backgroundLaunch").ignoresSafeArea()
+            ZStack {
+                Image("qb-logo")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 178, height: 154)
+                VStack {
+                    Spacer()
                     
-                    settingsView()
-                        .toolbar(tabBarVisibility, for: .tabBar)
-                        .toolbarBackground(theme.color.mainBackground, for: .tabBar)
-                        .toolbarBackground(tabBarVisibility, for: .tabBar)
-                        .tabItem {
-                            Label(TabIndex.settings.title, systemImage: TabIndex.settings.systemIcon)
-                        }
-                        .tag(TabIndex.settings)
-                    
-                    disconnectView()
-                        .toolbar(tabBarVisibility, for: .tabBar)
-                        .toolbarBackground(theme.color.mainBackground, for: .tabBar)
-                        .toolbarBackground(tabBarVisibility, for: .tabBar)
-                        .tabItem {
-                            Label(viewModel.authState == .unAuthorized ? TabIndex.enter.title : TabIndex.exit.title,
-                                  systemImage: viewModel.authState == .unAuthorized
-                                  ? TabIndex.enter.systemIcon : TabIndex.exit.systemIcon)
-                        }
-                        .tag(TabIndex.exit)
-                    
-                        .onChange(of: viewModel.authState) { authState in
-                            self.selectedTabIndex = authState == .authorized ? TabIndex.dialogs : TabIndex.exit
-                        }
-                }
-                .accentColor(theme.color.mainElements)
-                .onAppear {
-                    selectedTabIndex = QBSession.current.currentUser != nil ? TabIndex.dialogs : TabIndex.exit
-                    viewModel.authState = QBSession.current.currentUser != nil
-                    ? AuthState.authorized : AuthState.unAuthorized
-                    theme = appThemes[UserDefaults.standard.integer(forKey: "Theme")]
-                    setupSettings()
-                    tabBarVisibility = .visible
+                    Text("Powered by QuickBlox")
+                        .font(.system(size: 12, weight: .medium))
+                        .foregroundColor(.white)
                 }
             }
         }
@@ -141,7 +140,7 @@ struct LoginScreen: View {
     private func disconnectView() -> some View {
         ZStack {
             theme.color.mainBackground.ignoresSafeArea()
-            Button("Disconnect") {
+            Button("Log out") {
                 viewModel.disconnect()
             }
             .padding()
@@ -274,28 +273,10 @@ struct LoginScreen: View {
     
     @ViewBuilder
     private func settingsView() -> some View {
-        ThemeSelectBar(theme: theme, selectedSegment: $selectedSegment)
-            .onChange(of: selectedSegment) { selectedSegment in
-                if let selectedSegment {
-                    theme = switchTheme(selectedSegment)
-                    setupSettings()
-                }
-            }
+        SettingsView(theme: $theme, onThemeChanged: setupSettings)
             .onAppear {
                 tabBarVisibility = Visibility.visible
             }
-    }
-    
-    private func switchTheme(_ themeType: ThemeType) -> AppTheme {
-        UserDefaults.standard.set(themeType.rawValue, forKey: "Theme")
-        switch themeType {
-        case .CustomTheme:
-            UserDefaults.standard.set(1, forKey: "Theme")
-            return appThemes[1]
-        default:
-            UserDefaults.standard.set(0, forKey: "Theme")
-            return appThemes[0]
-        }
     }
     
     private struct InfoText: View {
@@ -312,40 +293,22 @@ struct LoginScreen: View {
         QuickBloxUIKit.settings.theme = theme
         
         // Hide backButton for Dialogs Screen
-        if openWithTabBar == true {
+        if tabBarVisibility == .visible {
             QuickBloxUIKit.settings.dialogsScreen.header.leftButton.hidden = true
         }
         
         // Setup Background Image for Dialog Screen
         QuickBloxUIKit.settings.dialogScreen.backgroundImage = Image("dialogBackground")
         QuickBloxUIKit.settings.dialogScreen.backgroundImageColor = theme.color.divider
-        if openWithTabBar {
-            QuickBloxUIKit.settings.dialogsScreen.tabIndex.externalIndexes = [.settings, .exit]
-        }
     }
     
     private func setupFeatures() {
+        QBSettings.logLevel = .debug
+        QBSettings.enableXMPPLogging()
+        QuickBloxLog.LogSettings.type = .details
+        
+        QuickBloxUIKit.feature.ai.smartChatAssistantId = ""
         QuickBloxUIKit.feature.ai.apiKey = ""
         QuickBloxUIKit.feature.ai.ui = AIUISettings(theme)
-        QuickBloxUIKit.feature.forward.enable = true
-        QuickBloxUIKit.feature.reply.enable = true
-        QuickBloxUIKit.feature.toolbar.enable = openWithTabBar
     }
-}
-
-struct LoginScreen_Previews: PreviewProvider {
-    static var previews: some View {
-        Group {
-            LoginScreen()
-            LoginScreen()
-                .preferredColorScheme(.dark)
-        }
-    }
-}
-
-public extension TabIndex {
-    static let exit = TabIndex(title: "Exit",
-                               systemIcon: "figure.walk.departure")
-    static let enter = TabIndex(title: "Enter",
-                               systemIcon: "figure.walk.arrival")
 }
