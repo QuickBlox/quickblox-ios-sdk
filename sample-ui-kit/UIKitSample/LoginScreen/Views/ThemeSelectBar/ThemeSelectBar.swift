@@ -16,36 +16,34 @@ struct ThemeSelectBar: View {
     public var displayedTypes: [ThemeType] = [.CustomTheme, .QBTheme]
     
     var body: some View {
-        NavigationView {
-            ZStack {
-                theme.color.mainBackground.ignoresSafeArea()
-                HStack(spacing: 40) {
-                    ForEach(displayedTypes, id:\.self) { theme in
-                        VStack(spacing: 8) {
-                            Text(theme.rawValue)
-                                .font(.footnote)
-                                .foregroundColor(Color.primary)
-                            ZStack(alignment: .center) {
-                                Rectangle()
-                                    .frame(width: 124, height: 124)
-                                    .cornerRadius(10)
-                                Button {
-                                    selectedSegment = theme
-                                } label: {
-                                    
-                                    theme.image
-                                        .resizable()
-                                        .scaledToFit()
-                                        .frame(width: 120, height: 120)
-                                        .cornerRadius(8)
-                                }
+        ZStack {
+            theme.color.mainBackground.ignoresSafeArea()
+            HStack(spacing: 40) {
+                ForEach(displayedTypes, id:\.self) { theme in
+                    VStack(spacing: 8) {
+                        Text(theme.rawValue)
+                            .font(.footnote)
+                            .foregroundColor(Color.primary)
+                        ZStack(alignment: .center) {
+                            Rectangle()
+                                .frame(width: 124, height: 124)
+                                .cornerRadius(10)
+                            Button {
+                                selectedSegment = theme
+                            } label: {
+                                
+                                theme.image
+                                    .resizable()
+                                    .scaledToFit()
+                                    .frame(width: 120, height: 120)
+                                    .cornerRadius(8)
                             }
                         }
                     }
                 }
-                .frame(height: 144)
-                
             }
+            .frame(height: 144)
+            
         }
     }
 }

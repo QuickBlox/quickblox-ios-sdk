@@ -1,5 +1,5 @@
 //
-//  LoginViewModal.swift
+//  LoginViewModel.swift
 //  UIKitSample
 //
 //  Created by Injoit on 14.06.2023.
@@ -9,7 +9,7 @@
 import SwiftUI
 import Combine
 
-final class LoginViewModal: ObservableObject {
+final class LoginViewModel: ObservableObject {
     
     enum Regex: String {
         case login = "^[a-zA-Z][a-zA-Z0-9]{2,49}$"
@@ -75,7 +75,7 @@ final class LoginViewModal: ObservableObject {
 }
 
 // MARK: - Validation
-private extension LoginViewModal {
+private extension LoginViewModel {
     
     var isLoginValidPublisher: AnyPublisher<Bool, Never> {
         $login
